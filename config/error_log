@@ -1,0 +1,4 @@
+[14-Jun-2023 01:06:49 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home4/hyderab3/public_html/dealmania/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home4/hyderab3/public_html/dealmania/config/cache.php on line 18
